@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="Fairway">
+  <rect width="32" height="32" rx="6" fill="#0b100e"/>
+  <rect x="7.5" y="6" width="4" height="21" rx="1.2" fill="#d6b25e"/>
+  <path d="M11.5 6.5 H25 L19 13 H11.5 Z" fill="#e15a4a"/>
+  <circle cx="9.5" cy="5.4" r="2.1" fill="#f4efe4"/>
+</svg>
